@@ -7,7 +7,7 @@ Build notes (things to remember as I struggle to install dependencies and build)
   3. run ```make install``` to build the libraries and stick them in ```/libs```
  * For gtest, instructions should be similar, but I haven't gotten it to work. Attempt:
   1. clone repo
-  2. ```mkdir ../gtestoutput; cd ../gtestoutput```
+  2. ```mkdir gtestoutput; cd gtestoutput```
   3. ```cmake -DCMAKE_INSTALL_PREFIX:PATH=($path_to_multiversioning)/libs ../googletest```
   4. ```make```
   5. ```make install```
